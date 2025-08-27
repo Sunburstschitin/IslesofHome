@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "islesofhome",
+	"version": "${version}",
+	"name": "Isles Of Home",
+	"description": "Isles of Home is a world-altering mod that aims to bring the world Salami lived in to reality.",
+	"authors": [
+		"SOUNNAY BABEY"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/islesofhome/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.sunny.islesofhome.IslesOfHome"
+		],
+		"fabric-datagen": [
+			"net.sunny.islesofhome.IslesOfHomeDataGenerator"
+		],
+      "client": [
+        "net.sunny.islesofhome.IslesOfHomeClient"
+      ]
+	},
+	"mixins": [
+		"islesofhome.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
